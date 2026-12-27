@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: fsd-workshop-student-api
+    runtime: docker
+    rootDir: Experiment-12-MERN-Student-System/backend
+    healthCheckPath: /health
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+      - key: CLIENT_ORIGIN
+        fromService:
+          type: web
+          name: fsd-workshop-student-ui
+          property: host
+
+  - type: web
+    name: fsd-workshop-student-ui
+    runtime: static
+    rootDir: Experiment-12-MERN-Student-System/frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_API_BASE_URL
+        fromService:
+          type: web
+          name: fsd-workshop-student-api
+          property: host
