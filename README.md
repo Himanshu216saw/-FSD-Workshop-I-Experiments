@@ -2,8 +2,8 @@
 
 Practical work for FSD Workshop-I (25VA351), B.Tech ECE, Session 2026-27.
 
-**Student:** `<Your name>`  
-**Roll number:** `<Your roll number>`  
+**Student:** Himanshu saw  
+**Roll number:** 2500320310060  
 **Branch:** ECE
 
 ## Experiments
