@@ -26,3 +26,8 @@ Student fields: `rollNo`, `name`, `age`, and `branch`.
 
 ## Result
 The UI reads persistent records from MongoDB through the API and supports create, list, update, and delete operations.
+
+
+## Deployment link
+frontend--https://fsd-workshop-i-experiments-8vpv.onrender.com
+backend-- https://fsd-workshop-student-api.onrender.com
