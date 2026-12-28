@@ -29,6 +29,10 @@ const clientOrigin = /^https?:\/\//.test(configuredOrigin)
 app.use(cors({ origin: clientOrigin }));
 app.use(express.json({ limit: "100kb" }));
 
+app.get("/", (_request, response) => {
+  response.send("Student Management API is running successfully!");
+});
+
 app.get("/health", (_request, response) => {
   response.status(mongoose.connection.readyState === 1 ? 200 : 503).json({
     status: mongoose.connection.readyState === 1 ? "ok" : "unavailable",
